@@ -1,6 +1,9 @@
 # Compound Interest Calculator
+
 A simple web application built with **Python** and **Streamlit** to calculate compound interest
+
 **Try the Live App:** [Click here](https://compoundinterestcalculator-fk3656oorqgzscwx5u3wyf.streamlit.app/)
+
 ## Preview
 ### Application Interface
 <img width="1085" height="735" alt="image" src="https://github.com/user-attachments/assets/6726b070-a51c-49f7-ab47-ae47d15e3bfe" />
