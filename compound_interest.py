@@ -15,20 +15,20 @@ air = annual_interest_rate / 100  # Converting interest rate to decimal
 
 # Selecting the compounding frequency by user selection
 if compounding_frequency == "Annually (1)":
-                                n = 1
+                 n = 1
 elif compounding_frequency == "Semi-Annually (2)":
-                                n = 2
+                 n = 2
 elif compounding_frequency == "Quarterly (4)":
-                                n = 4
+                 n = 4
 elif compounding_frequency == "Monthly (12)":   
-                                n = 12                           
+                 n = 12                           
 elif compounding_frequency == "Daily (365)":
-                                n = 365         
+                 n = 365         
 else:
-                            n = st.number_input("Custom Frequency (Times per year)",value=1.0)  
-                            if n <= 0:  # To prevent division by zero error
-                                    st.error("Compounding Frequency must be greater than zero")
-                                    st.stop()
+                 n = st.number_input("Custom Frequency (Times per year)",value=1.0)  
+                 if n <= 0:  # To prevent division by zero error
+                                st.error("Compounding Frequency must be greater than zero")
+                                st.stop()
 
 final_amount = round(principal*((1+(air/n))**(n*time)), 2)   # Calculate the final amount                                 
 if st.button("Calculate"):        #  Calculate button                                       
