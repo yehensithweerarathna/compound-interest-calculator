@@ -10,6 +10,10 @@ A simple web application built with **Python** and **Streamlit** to calculate co
 ### Growth Chart
 <img width="1069" height="530" alt="image" src="https://github.com/user-attachments/assets/3badcaa5-a9c6-42e6-a8d6-cdbc84d8e2f9" />
 
-!["Try the live app"](https://compoundinterestcalculator-fk3656oorqgzscwx5u3wyf.streamlit.app/)
+**Try the Live App:** [Click here](https://bmicalculator-yehen.streamlit.app/)
+## Tech Stack
+-Python
+-streamlit
+-pandas
 
 
