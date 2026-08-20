@@ -8,7 +8,8 @@ A simple web application built with **Python** and **Streamlit** to calculate co
 
 The Compound Interest is calculated using the standard formula:
 
-<img width="301" height="130" alt="image" src="https://github.com/user-attachments/assets/b94c67ca-e847-493d-9363-8f7e23c59aec" />
+<img width="540" height="260" alt="image" src="https://github.com/user-attachments/assets/0b03bcf2-9bfb-4944-ba8d-dceb8dc2bf7c" />
+
 
 
 Where:
