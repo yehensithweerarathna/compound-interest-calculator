@@ -8,17 +8,20 @@ A simple web application built with **Python** and **Streamlit** to calculate co
 
 The Compound Interest is calculated using the standard formula:
 
-$$A = P \left(1 + \frac{r}{n}\right)^{nt}$$
+<img width="301" height="130" alt="image" src="https://github.com/user-attachments/assets/b94c67ca-e847-493d-9363-8f7e23c59aec" />
+
 
 Where:
-* **A** = Final Amount (Principal + Interest)
-* **P** = Initial Principal Balance
+* **A** = Final Amount
+* **P** = Principal Amount
 * **r** = Annual Interest Rate (in decimal form, e.g., 5% = 0.05)
-* **n** = Number of times interest is compounded per year
-* **t** = Time period in years
+* **n** = Compounding Frequency per Year
+* **t** = Time in years
 
 ### Compound Interest (CI):
-$$CI = A - P$$
+
+<img width="301" height="130" alt="image" src="https://github.com/user-attachments/assets/751c4da3-9325-4fa6-a00f-3abccccadd25" />
+
 
 ## Preview
 ### Application Interface
