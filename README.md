@@ -4,7 +4,7 @@ A simple web application built with **Python** and **Streamlit** to calculate co
 
 **Try the Live App:** [Click here](https://compoundinterestcalculator-fk3656oorqgzscwx5u3wyf.streamlit.app/)
 
-## 📐 Formula Used
+## Formula Used
 
 The Compound Interest is calculated using the standard formula:
 
