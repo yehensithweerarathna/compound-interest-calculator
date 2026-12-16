@@ -25,7 +25,8 @@ Where:
 
 ### Compound Interest (CI):
 
-<img width="301" height="130" alt="image" src="https://github.com/user-attachments/assets/751c4da3-9325-4fa6-a00f-3abccccadd25" />
+<img width="501" height="207" alt="image" src="https://github.com/user-attachments/assets/905e0c85-fccf-4d1d-9bc0-1aa532bae055" />
+
 
 
 ## Preview
