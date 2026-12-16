@@ -8,7 +8,8 @@ A simple web application built with **Python** and **Streamlit** to calculate co
 
 The Compound Interest is calculated using the standard formula:
 
-<img width="540" height="260" alt="image" src="https://github.com/user-attachments/assets/0b03bcf2-9bfb-4944-ba8d-dceb8dc2bf7c" />
+<img width="251" height="82" alt="image" src="https://github.com/user-attachments/assets/c2355019-55bd-4634-a73d-97adcbd10c41" />
+
 
 
 
@@ -16,8 +17,11 @@ Where:
 * **A** = Final Amount
 * **P** = Principal Amount
 * **r** = Annual Interest Rate (in decimal form, e.g., 5% = 0.05)
-* **n** = Compounding Frequency per Year
+* **m** = Compounding Frequency per Year
 * **t** = Time in years
+
+<img width="833" height="400" alt="image" src="https://github.com/user-attachments/assets/be68d71f-5950-40cb-96b2-29c2617a56bc" />
+  
 
 ### Compound Interest (CI):
 
