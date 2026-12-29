@@ -14,7 +14,7 @@ The Compound Interest is calculated using the standard formula:
 
 
 Where:
-* **A** = Future Value
+* **FV** = Future Value
 * **P** = Principal Amount
 * **r** = Annual Interest Rate (in decimal form, e.g., 5% = 0.05)
 * **m** = Compounding Frequency per Year
