@@ -2,7 +2,7 @@
 
 A simple web application built with **Python** and **Streamlit** to calculate compound interest
 
-**Try the Live App:** [Click here](https://compoundinterestcalculator-fk3656oorqgzscwx5u3wyf.streamlit.app/)
+**Try the Live App:** [Click here](https://compound-interest-calculator-buxbeufd4pal6pa9fsqjbd.streamlit.app/)
 
 ## Formula Used
 
